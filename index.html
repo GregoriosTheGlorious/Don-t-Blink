@@ -272,6 +272,8 @@ h1.title { font-size: clamp(2.3rem, 13vw, 4rem); }
   .btn, .toast { transition: none; }
 }
 </style>
+<meta name="google-adsense-account" content="ca-pub-3658090146221282">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3658090146221282" crossorigin="anonymous"></script>
 </head>
 <body>
 <main id="app" data-screen="home">
@@ -875,9 +877,9 @@ function pickTarget(markerAngle, dir, rnd) {
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { if (!nameSheet.hidden) skipName(); else if (!boardEl.hidden) closeBoard(); } });
 
   /* ---------- ad banner (home screen only; stays off until both ids are filled in) ---------- */
-  const ADS_CLIENT = '';   // your AdSense publisher id, e.g. 'ca-pub-1234567890123456'
+  const ADS_CLIENT = 'ca-pub-3658090146221282';   // your AdSense publisher id, e.g. 'ca-pub-1234567890123456'
   const ADS_SLOT = '';     // the numeric id of your 320x50 ad unit
-  let adLib = false;
+  let adLib = true;   // the AdSense script is loaded from <head>
   function loadAd(id) {
     const box = $(id);
     box.innerHTML = '<ins class="adsbygoogle" style="display:inline-block;width:320px;height:50px" data-ad-client="' + ADS_CLIENT + '" data-ad-slot="' + ADS_SLOT + '"></ins>';
